@@ -48,8 +48,6 @@ npm install -g sinopia
 ```
 ####启动
 
-启动
-
 ```
 $ sinopia
  warn  --- config file  - .....\AppData\Roaming\sinopia\config.yaml
@@ -65,7 +63,7 @@ $ sinopia
 
 安装pm2:`nam install -g pm2`
 
-启动：`pm2 start `which sinopia``
+启动：pm2 start \`which sinopia\`
 
 更多高级的pm2使用方法可以查看[pm2电子书](https://wohugb.gitbooks.io/pm2/content/)，相当详细，强烈推荐。
 
@@ -76,7 +74,7 @@ Sinopia的特点是，你在哪个目录运行，它的就会在对应的目录�
 root@debian:/usr/local/apps/sinopia# ls
 config.yaml  htpasswd  storage
 ```
-其中config.yaml是用来配置访问权限，代理，文件存储路径等所有配置信息的，htppasswd用来保存用户的账号密码等息息，storage是用来存放npm包的。
+其中config.yaml是用来配置访问权限，代理，文件存储路径等所有配置信息的，htpasswd用来保存用户的账号密码等息息，storage是用来存放npm包的。
 
 ####config.yam配置文件
 
