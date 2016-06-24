@@ -37,12 +37,17 @@ sinopia有以下几个优势值得关注：
 3、支持配置上游registry配置，一次拉取即缓存；
 4、支持forever及pm2守护进程管理；
 
-###安装
+###部署
+
+####安装
+
 首先，你要自己配置nodejs及npm的环境，然后运行
 
 ```
 npm install -g sinopia
 ```
+####启动
+
 启动
 
 ```
@@ -52,10 +57,13 @@ $ sinopia
 ```
 然后打开：`http://localhost:4873/`
 ![安装成功画面](http://xuelipi.com/wp-content/uploads/2016/04/20160329130903.jpg)
-
-
+如果能正常显示，说明安装成功。
+####使用pm2启动
+当然，你也可以使用[pm2](https://github.com/Unitech/pm2)或其他的守护进程进行管理，具体步骤如下：
+安装pm2:`nam install -g pm2`
+启动：`pm2 start `which sinopia``
+更多高级的pm2使用方法可以查看[pm2电子书](https://wohugb.gitbooks.io/pm2/content/)。
 ###服务端配置
-
 
 
 ###客户端使用
