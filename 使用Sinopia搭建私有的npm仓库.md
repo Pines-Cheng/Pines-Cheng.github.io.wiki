@@ -31,10 +31,27 @@
 
 ###为什么选择sinopia
 
-
+sinopia有以下几个优势值得关注：
+1、不同步拉取npm库，占据大量硬盘，没有硬盘被撑爆的问题；
+2、安装配置极其简单,不需要数据库；
+3、支持配置上游registry配置，一次拉取即缓存；
+4、支持forever及pm2守护进程管理；
 
 ###安装
+首先，你要自己配置nodejs及npm的环境，然后运行
 
+```
+npm install -g sinopia
+```
+启动
+
+```
+$ sinopia
+ warn  --- config file  - .....\AppData\Roaming\sinopia\config.yaml
+ warn  --- http address - http://localhost:4873/
+```
+然后打开：`http://localhost:4873/`
+![安装成功画面](http://xuelipi.com/wp-content/uploads/2016/04/20160329130903.jpg)
 
 
 ###服务端配置
@@ -45,4 +62,4 @@
 
 
 
-###外网访问、权限配置
+###完善
